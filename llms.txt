@@ -1,0 +1,45 @@
+# Hollin Bay
+
+> A 22-room hotel on a rocky headland on the Oregon coast, with a restaurant, a cedar sauna and rooms from $210 a night. Demo project. The hotel is fictional.
+
+## About
+
+Boutique hotel with 22 rooms, a restaurant and a cedar sauna on a headland on the Oregon coast. Demo project, fictional.
+
+- Location: 1 Headland Road, Hollin Bay, OR, 97000, US
+- Area served: Oregon coast
+- Price range: $$$
+
+## Services and prices
+
+- Tide Room (24 m², sleeps 2): A quiet room on the landward side, with the shore pines at the window. — from 210 USD
+- Cove Room (30 m², sleeps 2): King bed, a deep window seat and a view across the cove. — from 290 USD
+- Headland Suite (48 m², sleeps 3): The corner of the house: windows on two sides and a private terrace. — from 450 USD
+- Boathouse (38 m², sleeps 2): A detached cabin on the rocks, with a bath beside the window. — from 380 USD
+- The Loft (55 m², sleeps 4): The only family room: under the roof, with beds for four. — from 520 USD
+
+## Contact
+
+- Email: stay@hollinbay.example
+- Phone: +1 (541) 555-0142
+- Address: 1 Headland Road, Hollin Bay, OR, 97000, US
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/hollin-bay/): Hollin Bay: boutique hotel on the Oregon coast
+- [About Hollin Bay](https://souwerop-lab.github.io/hollin-bay/about.html)
+- [Boathouse: 38 m², king bed — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/boathouse.html)
+- [Book a room — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/book.html)
+- [Contact and directions — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/contact.html)
+- [Cove Room: 30 m², king bed — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/cove-room.html)
+- [Things to do on the coast — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/experiences.html)
+- [FAQ and house rules — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/faq.html)
+- [Gallery — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/gallery.html)
+- [Headland Suite: 48 m², king bed and sofa bed — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/headland-suite.html)
+- [Privacy — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/privacy.html)
+- [Restaurant: Slack Tide — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/restaurant.html)
+- [Rooms and suites — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/rooms.html)
+- [Sauna and cold plunge — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/spa.html)
+- [Terms of stay — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/terms.html)
+- [The Loft: 55 m², double bed and two single beds — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/the-loft.html)
+- [Tide Room: 24 m², queen bed — Hollin Bay](https://souwerop-lab.github.io/hollin-bay/tide-room.html)
